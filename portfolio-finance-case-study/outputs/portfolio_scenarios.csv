@@ -1,0 +1,5 @@
+scenario,capital_ceiling_m,capital_factor,benefit_factor,selected_projects,initial_spend_m,combined_npv_m,headroom_m
+"Base case, £25m cap",25,1.0,1.0,Flood Resilience Upgrades + Leakage Reduction Programme,24.0,17.17,1.0
+"Base case, £30m cap",30,1.0,1.0,Smart Meter Expansion + Flood Resilience Upgrades,26.5,18.911,3.5
+"Conservative: costs +20%, benefits -15%",30,1.2,0.85,Smart Meter Expansion + Leakage Reduction Programme,27.0,5.162,3.0
+"Upside: costs +5%, benefits +10%",30,1.05,1.1,Smart Meter Expansion + Flood Resilience Upgrades,27.825,22.861,2.175

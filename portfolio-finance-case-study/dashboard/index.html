@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Capital Portfolio Appraisal</title>
+<style>:root{--ink:#17324d;--blue:#147d92;--pale:#e9f4f6;--line:#d7e0e5;--muted:#526477}
+*{box-sizing:border-box}body{margin:0;background:#f5f8fa;color:var(--ink);font:16px/1.55 Arial,sans-serif}
+main{max-width:1000px;margin:34px auto;padding:0 22px}h1{font-size:30px;margin:0 0 6px}h2{font-size:20px;margin:24px 0 10px}
+.muted{color:var(--muted)}.notice{background:var(--pale);padding:14px 17px;border-left:4px solid var(--blue);margin:18px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.card,section{background:white;border:1px solid var(--line);border-radius:9px;padding:16px}
+.card strong{display:block;font-size:23px;color:var(--blue)}.card span{color:var(--muted);font-size:14px}section{margin-top:16px;overflow-x:auto}
+svg{width:100%;min-width:560px}.label{font:14px Arial;fill:var(--ink)}.value{font:bold 14px Arial;fill:var(--ink)}.bar{fill:var(--blue)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid var(--line)}th{background:var(--pale)}
+footer{font-size:13px;color:var(--muted);margin:17px 2px}</style></head><body><main>
+<h1>Capital Investment Portfolio Appraisal</h1><p class="muted">Independent case study · Fictional utility · Illustrative figures only</p>
+<div class="notice"><b>Decision question:</b> Which project combination offers the strongest financial case within the capital ceiling, while supporting strategic priorities?</div>
+<div class="cards"><div class="card"><strong>£30m</strong><span>Illustrative capital ceiling</span></div>
+<div class="card"><strong>£26.5m</strong><span>Selected base-case spend</span></div>
+<div class="card"><strong>£18.9m</strong><span>Selected portfolio NPV, six years</span></div>
+<div class="card"><strong>3.5%</strong><span>Illustrative discount rate</span></div></div>
+<section><h2>Project NPV at base assumptions</h2><svg viewBox="0 0 760 190" role="img" aria-label="Project NPV comparison"><text x="8" y="55" class="label">Smart Meter Expansion</text><rect x="225" y="36" width="312.6" height="26" rx="5" class="bar"/><text x="547.6" y="55" class="value">£9.1m</text><text x="8" y="107" class="label">Flood Resilience Upgrades</text><rect x="225" y="88" width="340.0" height="26" rx="5" class="bar"/><text x="575.0" y="107" class="value">£9.9m</text><text x="8" y="159" class="label">Leakage Reduction Programme</text><rect x="225" y="140" width="252.5" height="26" rx="5" class="bar"/><text x="487.5" y="159" class="value">£7.3m</text></svg></section>
+<section><h2>Portfolio affordability and scenarios</h2><table><thead><tr><th>Scenario</th><th>Cap</th><th>Selected portfolio</th><th>Spend</th><th>NPV</th><th>Headroom</th></tr></thead><tbody><tr><td>Base case, £25m cap</td><td>£25m</td><td>Flood Resilience Upgrades + Leakage Reduction Programme</td><td>£24.0m</td><td>£17.2m</td><td>£1.0m</td></tr><tr><td>Base case, £30m cap</td><td>£30m</td><td>Smart Meter Expansion + Flood Resilience Upgrades</td><td>£26.5m</td><td>£18.9m</td><td>£3.5m</td></tr><tr><td>Conservative: costs +20%, benefits -15%</td><td>£30m</td><td>Smart Meter Expansion + Leakage Reduction Programme</td><td>£27.0m</td><td>£5.2m</td><td>£3.0m</td></tr><tr><td>Upside: costs +5%, benefits +10%</td><td>£30m</td><td>Smart Meter Expansion + Flood Resilience Upgrades</td><td>£27.8m</td><td>£22.9m</td><td>£2.2m</td></tr></tbody></table></section>
+<section><h2>Interpretation</h2><p>The model selects Smart Meter Expansion and Flood Resilience Upgrades at a £30m cap. This is a scenario result, not an approved recommendation. Validate benefit evidence, costs, delivery phasing, dependencies and the approved appraisal method before a real decision.</p></section>
+<footer>All inputs are synthetic. This is not Anglian Water analysis or a real investment recommendation. Read the repository assumptions before presenting it.</footer></main></body></html>

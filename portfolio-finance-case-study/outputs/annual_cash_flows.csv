@@ -1,0 +1,22 @@
+project_id,project_name,year,capex_m,gross_benefit_m,opex_m,residual_value_m,net_cashflow_m,discount_factor
+P01,Smart Meter Expansion,0,12.5,0,0,0,-12.5,1.0
+P01,Smart Meter Expansion,1,0,4.6,0.6,0,4.0,0.966184
+P01,Smart Meter Expansion,2,0,4.6,0.6,0,4.0,0.933511
+P01,Smart Meter Expansion,3,0,4.6,0.6,0,4.0,0.901943
+P01,Smart Meter Expansion,4,0,4.6,0.6,0,4.0,0.871442
+P01,Smart Meter Expansion,5,0,4.6,0.6,0,4.0,0.841973
+P01,Smart Meter Expansion,6,0,4.6,0.6,0.3,4.3,0.813501
+P02,Flood Resilience Upgrades,0,14.0,0,0,0,-14.0,1.0
+P02,Flood Resilience Upgrades,1,0,5.3,0.9,0,4.4,0.966184
+P02,Flood Resilience Upgrades,2,0,5.3,0.9,0,4.4,0.933511
+P02,Flood Resilience Upgrades,3,0,5.3,0.9,0,4.4,0.901943
+P02,Flood Resilience Upgrades,4,0,5.3,0.9,0,4.4,0.871442
+P02,Flood Resilience Upgrades,5,0,5.3,0.9,0,4.4,0.841973
+P02,Flood Resilience Upgrades,6,0,5.3,0.9,0.5,4.9,0.813501
+P03,Leakage Reduction Programme,0,10.0,0,0,0,-10.0,1.0
+P03,Leakage Reduction Programme,1,0,3.8,0.55,0,3.25,0.966184
+P03,Leakage Reduction Programme,2,0,3.8,0.55,0,3.25,0.933511
+P03,Leakage Reduction Programme,3,0,3.8,0.55,0,3.25,0.901943
+P03,Leakage Reduction Programme,4,0,3.8,0.55,0,3.25,0.871442
+P03,Leakage Reduction Programme,5,0,3.8,0.55,0,3.25,0.841973
+P03,Leakage Reduction Programme,6,0,3.8,0.55,0.0,3.25,0.813501
