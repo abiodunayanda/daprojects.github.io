@@ -1,0 +1,19 @@
+// Starter measures; paste individually into Power BI after importing and renaming tables.
+// Confirm the relationship and validate outputs before publishing.
+Complete Records =
+COUNTROWS(FILTER(AnnualMonitoring, NOT ISBLANK(AnnualMonitoring[SpillCount]) && NOT ISBLANK(AnnualMonitoring[SpillHours])))
+
+Incomplete Records =
+COUNTROWS(AnnualMonitoring) - [Complete Records]
+
+Recorded Spills =
+SUMX(FILTER(AnnualMonitoring, NOT ISBLANK(AnnualMonitoring[SpillCount]) && NOT ISBLANK(AnnualMonitoring[SpillHours])), AnnualMonitoring[SpillCount])
+
+Recorded Hours =
+SUMX(FILTER(AnnualMonitoring, NOT ISBLANK(AnnualMonitoring[SpillCount]) && NOT ISBLANK(AnnualMonitoring[SpillHours])), AnnualMonitoring[SpillHours])
+
+Avg Spill Duration =
+DIVIDE([Recorded Hours], [Recorded Spills])
+
+Coverage Review Flags =
+COUNTROWS(FILTER(AnnualMonitoring, NOT ISBLANK(AnnualMonitoring[MonitoringCoveragePct]) && AnnualMonitoring[MonitoringCoveragePct] < 90))
